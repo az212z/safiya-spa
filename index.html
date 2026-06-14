@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>مركز الأنوثة الصافية | Beauty &amp; Spa · القطيف</title>
+<meta name="description" content="مركز الأنوثة الصافية النسائي في القطيف. عناية بالشعر والبشرة، مكياج، حفاف، مناكير وباديكير، ومساج استرخائي، في أجواءٍ راقية وتقييم 4.5. احجزي عبر واتساب.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,600;1,6..96,500&family=El+Messiri:wght@500;600;700&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --blue:#5b7c97; --blue-d:#41617a; --blue-dd:#2c4459; --blue-l:#8aa7bd; --blue-soft:#dce8f0;
+  --rose:#cba298; --rose-d:#b1857a; --rose-soft:#f0e3de;
+  --cream:#f6f2ec; --cream2:#ece4d8; --pale:#e7eff4; --paper:#fbf8f3; --card:#fffefb;
+  --ink:#2a2e33; --ink2c:#5f656c; --ink3c:#979ca3;
+  --line:rgba(42,46,51,.12); --line2:rgba(42,46,51,.05);
+  --wline:rgba(255,255,255,.16); --wline2:rgba(255,255,255,.08);
+  --fa:'Tajawal',sans-serif; --fa-d:'El Messiri',sans-serif; --en:'Bodoni Moda',serif;
+  --ease:cubic-bezier(.32,.72,0,1); --maxw:1240px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--cream);color:var(--ink);font-family:var(--fa);font-weight:400;line-height:1.85;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+::selection{background:var(--blue);color:#fff}
+img{display:block;max-width:100%}a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{font-family:var(--fa-d);font-weight:600;line-height:1.22}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 32px}
+.en{font-family:var(--en)}
+
+#pre{position:fixed;inset:0;z-index:10000;background:var(--blue-dd);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;transition:opacity .9s var(--ease),visibility .9s}
+#pre.done{opacity:0;visibility:hidden;display:none;pointer-events:none}
+#pre .mk{font-family:var(--en);font-style:italic;font-size:34px;color:#fff;opacity:0;animation:pin 1s var(--ease) .15s forwards}
+#pre .pb{width:140px;height:1px;background:rgba(255,255,255,.2);overflow:hidden}#pre .pb i{display:block;height:100%;width:0;background:var(--blue-l);animation:pbar 2.1s var(--ease) .3s forwards}
+@keyframes pin{to{opacity:1;transform:none}}@keyframes pbar{to{width:100%}}
+
+#prog{position:fixed;top:0;left:0;right:0;height:3px;z-index:7000}#prog i{display:block;height:100%;width:0;background:var(--blue)}
+#nav{position:fixed;top:0;left:0;right:0;z-index:6500;transition:.4s var(--ease)}
+.nbar{display:flex;align-items:center;justify-content:space-between;gap:16px;max-width:var(--maxw);margin:0 auto;padding:18px 32px;transition:.4s var(--ease)}
+.brand{display:inline-flex;align-items:center;gap:11px}
+.brand img{width:42px;height:42px;border-radius:50%;object-fit:cover;border:1px solid var(--line)}
+.brand .t{display:flex;flex-direction:column;line-height:1.1}
+.brand .n{font-family:var(--fa-d);font-weight:700;font-size:17px;color:var(--ink)}
+.brand .s{font-family:var(--en);font-style:italic;font-size:10.5px;letter-spacing:.04em;color:var(--blue-d)}
+#nav:not(.shrink) .brand .n{color:#fff}#nav:not(.shrink) .brand .s{color:var(--blue-soft)}
+#nav.shrink{background:rgba(251,248,243,.93);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);box-shadow:0 10px 30px -22px rgba(42,46,51,.4);border-bottom:1px solid var(--line2)}
+#nav.shrink .nbar{padding-top:12px;padding-bottom:12px}
+.nav-links{display:flex;gap:4px}
+.nav-links a{font-size:14.5px;color:rgba(255,255,255,.92);padding:8px 15px;border-radius:100px;transition:.3s var(--ease);font-weight:500}
+.nav-links a:hover{color:#fff;background:rgba(255,255,255,.15)}
+#nav.shrink .nav-links a{color:var(--ink2c)}#nav.shrink .nav-links a:hover{color:var(--blue-d);background:var(--blue-soft)}
+.ncta{display:inline-flex;align-items:center;gap:9px;background:#fff;color:var(--blue-dd);padding:11px 22px;border-radius:100px;font-weight:700;font-size:14px;transition:.4s var(--ease)}
+#nav.shrink .ncta{background:var(--blue);color:#fff}
+.ncta:hover{transform:translateY(-1px)}.ncta svg{width:16px;height:16px;fill:currentColor}
+.burger{display:none;width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.18);border:none;cursor:pointer;position:relative}
+#nav.shrink .burger{background:var(--blue)}
+.burger span{position:absolute;left:12px;width:20px;height:2px;background:#fff;border-radius:2px;transition:.4s var(--ease)}
+.burger span:nth-child(1){top:16px}.burger span:nth-child(2){top:22px}.burger span:nth-child(3){top:28px}
+.burger.x span:nth-child(1){top:22px;transform:rotate(45deg)}.burger.x span:nth-child(2){opacity:0}.burger.x span:nth-child(3){top:22px;transform:rotate(-45deg)}
+
+#mob{position:fixed;inset:0;z-index:6400;background:var(--blue-dd);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;opacity:0;visibility:hidden;transition:.6s var(--ease)}
+#mob.open{opacity:1;visibility:visible}
+#mob a{font-family:var(--fa-d);font-weight:600;font-size:29px;color:#fff;opacity:0;transform:translateY(20px);transition:.6s var(--ease)}
+#mob a:hover{color:var(--blue-l)}
+#mob.open a{opacity:1;transform:none}
+#mob.open a:nth-child(1){transition-delay:.06s}#mob.open a:nth-child(2){transition-delay:.12s}#mob.open a:nth-child(3){transition-delay:.18s}#mob.open a:nth-child(4){transition-delay:.24s}
+
+.rv{opacity:0;transform:translateY(32px);filter:blur(5px);transition:opacity 1s var(--ease),transform 1s var(--ease),filter 1s var(--ease)}
+.rv.in{opacity:1;transform:none;filter:none}
+.rv.d1{transition-delay:.1s}.rv.d2{transition-delay:.2s}.rv.d3{transition-delay:.3s}
+
+/* HERO split */
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;padding:118px 0 60px;background:linear-gradient(160deg,var(--blue-dd),var(--blue-d) 55%,var(--blue))}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 80% 20%,rgba(255,255,255,.08),transparent 40%);pointer-events:none}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(30px,5vw,60px);align-items:center;width:100%}
+.hero .ey{display:inline-flex;align-items:center;gap:10px;font-family:var(--en);font-style:italic;font-size:17px;color:var(--blue-soft)}
+.hero .ey::before{content:"";width:28px;height:1px;background:var(--blue-l)}
+.hero h1{font-size:clamp(38px,5.4vw,68px);color:#fff;line-height:1.14;margin:14px 0 0;font-weight:600}
+.hero h1 .en{font-family:var(--en);font-style:italic;font-weight:500;color:var(--blue-soft);display:block}
+.hero .sub{color:rgba(255,255,255,.85);font-size:clamp(16px,2.1vw,18.5px);max-width:44ch;margin-top:18px}
+.hero-act{display:flex;gap:13px;margin-top:30px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:11px;padding:15px 26px;border-radius:100px;font-weight:700;font-size:15.5px;transition:.4s var(--ease);font-family:var(--fa)}
+.btn svg{width:18px;height:18px}
+.btn-1{background:#25d366;color:#06351a}.btn-1 svg{fill:#06351a}.btn-1:hover{transform:translateY(-2px);box-shadow:0 18px 34px -14px rgba(37,211,102,.5)}
+.btn-2{background:rgba(255,255,255,.1);border:1.5px solid var(--wline);color:#fff}.btn-2 svg{fill:var(--blue-soft)}.btn-2:hover{background:rgba(255,255,255,.18)}
+.hero-stats{display:flex;gap:34px;margin-top:42px;flex-wrap:wrap}
+.hero-stats .st b{font-family:var(--en);font-style:italic;font-size:28px;color:#fff;line-height:1;display:block}
+.hero-stats .st small{font-size:12.5px;color:rgba(255,255,255,.66)}
+.hero-im{position:relative}
+.hero-im .ph{border-radius:200px 200px 18px 18px;overflow:hidden;border:1px solid var(--wline);box-shadow:0 50px 90px -50px rgba(0,0,0,.6);aspect-ratio:5/6}
+.hero-im .ph img{width:100%;height:100%;object-fit:cover}
+.hero-im .logo{position:absolute;bottom:-22px;left:-18px;width:96px;height:96px;border-radius:50%;background:var(--pale);border:4px solid var(--blue-dd);overflow:hidden;box-shadow:0 18px 40px -18px rgba(0,0,0,.5)}
+.hero-im .logo img{width:100%;height:100%;object-fit:cover}
+
+.sec{padding:clamp(72px,9vw,116px) 0}
+.eyebrow{font-family:var(--en);font-style:italic;font-size:18px;color:var(--blue-d);display:inline-block}
+.shead{margin-bottom:clamp(38px,5vw,54px);max-width:720px}
+.shead.ctr{margin-left:auto;margin-right:auto;text-align:center}
+.shead h2{font-size:clamp(32px,5vw,54px);margin:4px 0 0;color:var(--ink);font-weight:600}
+.shead h2 .en{font-family:var(--en);font-style:italic;font-weight:500;color:var(--rose-d)}
+.shead p{color:var(--ink2c);font-size:16.5px;margin-top:12px}
+.shead.ctr p{margin-left:auto;margin-right:auto;max-width:58ch}
+
+/* ABOUT */
+.about{background:var(--paper)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(36px,5vw,68px);align-items:center}
+.about-tx h2{font-size:clamp(30px,4.4vw,50px);color:var(--ink);font-weight:600}
+.about-tx h2 .en{font-family:var(--en);font-style:italic;font-weight:500;color:var(--rose-d)}
+.about-tx p{color:var(--ink2c);font-size:16.5px;margin-top:16px}
+.about-tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.about-tags span{font-size:13.5px;background:var(--card);border:1px solid var(--line);border-radius:100px;padding:9px 18px;color:var(--ink)}
+.about-im{position:relative;border-radius:18px;overflow:hidden;border:1px solid var(--line);box-shadow:0 44px 80px -50px rgba(42,46,51,.5);aspect-ratio:5/4}
+.about-im img{width:100%;height:100%;object-fit:cover}
+.about-im .tag{position:absolute;bottom:16px;right:16px;background:rgba(44,68,89,.94);color:#fff;border-radius:12px;padding:12px 18px;font-family:var(--fa);font-weight:700;font-size:14px}
+
+/* SERVICES */
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.svc{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:32px 26px;transition:.5s var(--ease);text-align:center}
+.svc:hover{transform:translateY(-6px);box-shadow:0 40px 70px -50px rgba(42,46,51,.4);border-color:var(--blue-l)}
+.svc .ic{width:62px;height:62px;border-radius:50%;background:var(--blue-soft);display:grid;place-items:center;margin:0 auto 18px;transition:.5s var(--ease)}
+.svc:hover .ic{background:var(--blue)}
+.svc .ic svg{width:29px;height:29px;fill:none;stroke:var(--blue-d);stroke-width:1.6;transition:.5s var(--ease)}
+.svc:hover .ic svg{stroke:#fff}
+.svc h3{font-size:23px;color:var(--ink);font-weight:600}.svc p{color:var(--ink2c);font-size:14.5px;margin-top:4px;line-height:1.7}
+
+/* GALLERY */
+.gallery{background:var(--blue-soft)}
+.gal-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.gal{position:relative;border-radius:16px;overflow:hidden;border:1px solid var(--line);aspect-ratio:1/1}
+.gal img{width:100%;height:100%;object-fit:cover;transition:.7s var(--ease)}
+.gal:hover img{transform:scale(1.06)}
+
+/* CTA */
+.band{background:var(--blue-dd);color:#fff;position:relative;overflow:hidden}
+.band::after{content:"";position:absolute;top:-30%;right:-6%;width:420px;height:420px;background:radial-gradient(circle,rgba(138,167,189,.34),transparent 65%);pointer-events:none}
+.band .wrap{position:relative;text-align:center;padding-top:74px;padding-bottom:74px}
+.band .en{font-family:var(--en);font-style:italic;font-size:23px;color:var(--blue-soft)}
+.band h2{font-size:clamp(30px,4.6vw,52px);color:#fff;margin:6px 0 0;font-weight:600}
+.band p{color:rgba(255,255,255,.85);font-size:16.5px;margin:14px auto 0;max-width:48ch}
+.band a{display:inline-flex;align-items:center;gap:11px;background:#25d366;color:#06351a;padding:17px 32px;border-radius:100px;font-weight:700;font-size:16.5px;margin-top:28px;transition:.4s var(--ease)}
+.band a svg{width:20px;height:20px;fill:#06351a}
+.band a:hover{transform:translateY(-2px);box-shadow:0 18px 38px -14px rgba(37,211,102,.5)}
+
+/* CONTACT */
+.contact{background:var(--cream)}
+.cc-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.cc-tx h2{font-size:clamp(30px,4.4vw,48px);color:var(--ink);margin-top:4px;font-weight:600}
+.cc-tx h2 .en{font-family:var(--en);font-style:italic;font-weight:500;color:var(--rose-d)}
+.cc-tx p{color:var(--ink2c);font-size:16.5px;margin-top:12px;max-width:44ch}
+.cc-info{margin-top:22px;display:flex;flex-direction:column;gap:12px}
+.cc-info a,.cc-info div{display:flex;align-items:center;gap:13px;color:var(--ink);font-size:15px}
+.cc-info svg{width:20px;height:20px;fill:var(--blue-d);flex:0 0 auto}
+.cc-act{display:flex;flex-direction:column;gap:13px}
+.cbtn{display:inline-flex;align-items:center;justify-content:center;gap:11px;padding:17px 26px;border-radius:100px;font-weight:700;font-size:16px;transition:.4s var(--ease)}
+.cbtn svg{width:20px;height:20px}
+.cbtn.wa{background:#25d366;color:#06351a}.cbtn.wa svg{fill:#06351a}.cbtn.wa:hover{transform:translateY(-2px);box-shadow:0 18px 36px -14px rgba(37,211,102,.55)}
+.cbtn.tel{background:var(--blue-dd);color:#fff}.cbtn.tel svg{fill:#fff}.cbtn.tel:hover{transform:translateY(-2px);background:var(--blue-d)}
+
+.foot{background:var(--blue-dd);color:#fff;padding:48px 0 30px}
+.foot-top{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;border-bottom:1px solid var(--wline);padding-bottom:26px}
+.foot .brand .n{color:#fff}.foot .brand .s{color:var(--blue-soft)}
+.foot p{color:rgba(255,255,255,.55);font-size:14px;max-width:34ch;margin-top:8px}
+.foot-bot{padding-top:22px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.foot-bot small{font-size:13px;color:rgba(255,255,255,.4)}.foot-bot small.en{font-family:var(--en);font-style:italic;font-size:14px}
+
+.wa-float{position:fixed;bottom:22px;left:22px;z-index:6000;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 16px 40px -12px rgba(37,211,102,.55);transition:.45s var(--ease);animation:wap 3s ease-in-out infinite}
+.wa-float:hover{transform:scale(1.08)}.wa-float svg{width:30px;height:30px;fill:#fff}
+@keyframes wap{0%,100%{box-shadow:0 16px 40px -12px rgba(37,211,102,.5)}50%{box-shadow:0 16px 54px -8px rgba(37,211,102,.85)}}
+
+@media(max-width:980px){
+  .nav-links{display:none}.burger{display:block}
+  .hero{padding-top:104px}.hero-grid{grid-template-columns:1fr;gap:48px}.hero-im{order:-1;max-width:360px;margin:0 auto}
+  .about-grid{grid-template-columns:1fr;gap:40px}.about-im{order:-1}
+  .svc-grid{grid-template-columns:1fr 1fr}
+  .gal-grid{grid-template-columns:1fr 1fr}
+  .cc-grid{grid-template-columns:1fr;gap:30px}
+}
+@media(max-width:600px){
+  .wrap{padding:0 20px}.nbar{padding:14px 20px}
+  .svc-grid{grid-template-columns:1fr}
+  .hero-act,.cc-act{flex-direction:column}.btn,.cbtn{justify-content:center}
+}
+</style>
+</head>
+<body>
+<div id="pre"><div class="mk">الأنوثة الصافية</div><div class="pb"><i></i></div></div>
+<div id="prog"><i></i></div>
+
+<header id="nav">
+  <div class="nbar">
+    <a href="#top" class="brand"><img src="img/logo.jpg" alt="شعار الأنوثة الصافية"><span class="t"><span class="n">الأنوثة الصافية</span><span class="s">Embrace your pure essence</span></span></a>
+    <nav class="nav-links">
+      <a href="#about">عن المركز</a>
+      <a href="#services">خدماتنا</a>
+      <a href="#gallery">أعمالنا</a>
+      <a href="#contact">احجزي</a>
+    </nav>
+    <a href="https://wa.me/966500745419?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D8%A8%D8%AD%D8%AC%D8%B2%20%D9%85%D9%88%D8%B9%D8%AF%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A3%D9%86%D9%88%D8%AB%D8%A9%20%D8%A7%D9%84%D8%B5%D8%A7%D9%81%D9%8A%D8%A9" target="_blank" rel="noopener" class="ncta"><svg viewBox="0 0 24 24"><path d="M.06 24l1.68-6.13A11.8 11.8 0 0 1 .16 11.9C.16 5.34 5.5 0 12.06 0a11.8 11.8 0 0 1 8.4 3.48 11.8 11.8 0 0 1 3.48 8.42c0 6.56-5.34 11.9-11.9 11.9a11.9 11.9 0 0 1-5.7-1.45L.06 24zM6.6 20.2c1.65.98 3.23 1.56 5.45 1.56 5.45 0 9.9-4.43 9.9-9.88 0-5.46-4.43-9.9-9.9-9.9-5.46 0-9.89 4.44-9.89 9.9 0 2.33.68 4.07 1.83 5.9l-.99 3.62 3.6-.95z"/></svg>احجزي موعدك</a>
+    <button class="burger" id="burger" aria-label="القائمة"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<nav id="mob">
+  <a href="#about">عن المركز</a>
+  <a href="#services">خدماتنا</a>
+  <a href="#gallery">أعمالنا</a>
+  <a href="#contact">احجزي</a>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div class="hero-tx">
+      <span class="ey">Beauty &amp; Spa · القطيف</span>
+      <h1>أنوثتكِ تستحقّ<br><span class="en">عناية صافية</span></h1>
+      <p class="sub">مركز الأنوثة الصافية النسائي في القطيف. مساحةٌ هادئة وراقية تجمع بين العناية بالشعر والبشرة، المكياج، الأظافر، والمساج المريح، بأيدي خبيرات وذوقٍ يليق بكِ.</p>
+      <div class="hero-act">
+        <a href="https://wa.me/966500745419?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D8%A8%D8%AD%D8%AC%D8%B2%20%D9%85%D9%88%D8%B9%D8%AF%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A3%D9%86%D9%88%D8%AB%D8%A9%20%D8%A7%D9%84%D8%B5%D8%A7%D9%81%D9%8A%D8%A9" target="_blank" rel="noopener" class="btn btn-1"><svg viewBox="0 0 24 24"><path d="M.06 24l1.68-6.13A11.8 11.8 0 0 1 .16 11.9C.16 5.34 5.5 0 12.06 0a11.8 11.8 0 0 1 8.4 3.48 11.8 11.8 0 0 1 3.48 8.42c0 6.56-5.34 11.9-11.9 11.9a11.9 11.9 0 0 1-5.7-1.45L.06 24zM6.6 20.2c1.65.98 3.23 1.56 5.45 1.56 5.45 0 9.9-4.43 9.9-9.88 0-5.46-4.43-9.9-9.9-9.9-5.46 0-9.89 4.44-9.89 9.9 0 2.33.68 4.07 1.83 5.9l-.99 3.62 3.6-.95z"/></svg>احجزي عبر واتساب</a>
+        <a href="#services" class="btn btn-2"><svg viewBox="0 0 24 24"><path d="M14 5l-1.4 1.4 4.6 4.6H4v2h13.2l-4.6 4.6L14 19l7-7z"/></svg>خدماتنا</a>
+      </div>
+      <div class="hero-stats">
+        <div class="st"><b>4.5★</b><small>تقييم العميلات</small></div>
+        <div class="st"><b>+87</b><small>تقييمًا موثقًا</small></div>
+        <div class="st"><b>نسائي</b><small>خصوصية تامة</small></div>
+      </div>
+    </div>
+    <div class="hero-im">
+      <div class="ph"><img src="img/hero.jpg" alt="ركن العناية في مركز الأنوثة الصافية بالقطيف"></div>
+      <div class="logo"><img src="img/logo.jpg" alt="شعار الأنوثة الصافية"></div>
+    </div>
+  </div>
+</header>
+
+<!-- ABOUT -->
+<section class="sec about" id="about">
+  <div class="wrap about-grid">
+    <div class="about-tx">
+      <span class="eyebrow rv">عن المركز</span>
+      <h2 class="rv d1">واحةُ <span class="en">أنوثةٍ</span> وراحة</h2>
+      <p class="rv d2">في الأنوثة الصافية نؤمن أن العناية بكِ تبدأ من الشعور بالراحة. صمّمنا لكِ مساحةً نظيفة وهادئة، يلتقي فيها الذوق الرفيع بالخدمة المتقنة، ليكون كل تفصيل مُعدًّا لإراحتكِ وإبراز جمالكِ الطبيعي، في خصوصيةٍ نسائية تامة.</p>
+      <div class="about-tags rv d2">
+        <span>العناية بالشعر</span><span>المكياج</span><span>الحفاف</span><span>مناكير وباديكير</span><span>المساج</span><span>العناية بالبشرة</span>
+      </div>
+    </div>
+    <div class="about-im rv d1">
+      <img src="img/about.jpg" alt="ركن المناكير في مركز الأنوثة الصافية">
+      <span class="tag">أجواء راقية وخصوصية تامة</span>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="sec" id="services">
+  <div class="wrap">
+    <div class="shead ctr rv">
+      <span class="eyebrow">Our Services</span>
+      <h2>عنايةٌ <span class="en">متكاملة</span> تليق بكِ</h2>
+      <p>باقةٌ من الخدمات النسائية بأيدي خبيرات، في أجواءٍ تمنحكِ راحةً حقيقية.</p>
+    </div>
+    <div class="svc-grid">
+      <div class="svc rv"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3c4 0 7 3 7 7 0 5-4 8-7 11-3-3-7-6-7-11 0-4 3-7 7-7zM12 7v6"/></svg></div><h3>العناية بالشعر</h3><p>قص، استشوار، صبغة وتسريحات مناسبات بأحدث الصيحات.</p></div>
+      <div class="svc rv d1"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 3 2 5 3 7h8c1-2 3-4 3-7a7 7 0 0 0-7-7zM9 21h6"/></svg></div><h3>المكياج</h3><p>لمسات احترافية تُبرز جمالكِ في مناسباتكِ بإطلالةٍ خالدة.</p></div>
+      <div class="svc rv d2"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 14c3-2 6-2 8 0M3 18c4-2 8-2 11 0M14 5l5 2-1 4M12 12l6-5"/></svg></div><h3>الحفاف والحواجب</h3><p>تنظيف وتشقير ورسم حواجب يمنح ملامحكِ تناسقًا وأناقة.</p></div>
+      <div class="svc rv"><div class="ic"><svg viewBox="0 0 24 24"><path d="M8 3l3 11M16 3l-3 11M10 18h4l-1 4h-2z"/></svg></div><h3>مناكير وباديكير</h3><p>عناية كاملة باليدين والقدمين بألوانٍ راقية ولمسةٍ أنيقة.</p></div>
+      <div class="svc rv d1"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 14c2-1 4-1 6 0M14 14c2-1 4-1 6 0M3 18c3-1.5 6-1.5 9 0 3-1.5 6-1.5 9 0M8 8a2 2 0 1 1 4 0c0 1.5-2 2.5-2 2.5S8 9.5 8 8z"/></svg></div><h3>المساج والاسترخاء</h3><p>جلسات تذيب التوتر وتعيد لجسمكِ توازنه وحيويته.</p></div>
+      <div class="svc rv d2"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="10" r="6"/><path d="M9 10a3 3 0 0 1 6 0M12 16v6"/></svg></div><h3>العناية بالبشرة</h3><p>تنظيف عميق وجلسات نضارة تُبرز إشراقة وجهكِ الطبيعية.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="sec gallery" id="gallery">
+  <div class="wrap">
+    <div class="shead ctr rv">
+      <span class="eyebrow">Our Work</span>
+      <h2>لمساتٌ <span class="en">من أعمالنا</span></h2>
+      <p>تفاصيل تعكس عنايتنا بالجمال والدقة في كل خدمة نقدّمها.</p>
+    </div>
+    <div class="gal-grid">
+      <div class="gal rv"><img src="img/g1.jpg" alt="عناية بالأظافر في الأنوثة الصافية"></div>
+      <div class="gal rv d1"><img src="img/g4.jpg" alt="ركن العناية في الأنوثة الصافية"></div>
+      <div class="gal rv d2"><img src="img/g2.jpg" alt="مناكير من الأنوثة الصافية"></div>
+      <div class="gal rv d3"><img src="img/g3.jpg" alt="ركن المناكير في الأنوثة الصافية"></div>
+    </div>
+  </div>
+</section>
+
+<!-- BAND -->
+<section class="band">
+  <div class="wrap">
+    <span class="en">Embrace your pure essence</span>
+    <h2>وقتكِ الخاص بانتظارك</h2>
+    <p>احجزي موعدكِ الآن عبر واتساب، ودعينا نهتمّ ببقية التفاصيل.</p>
+    <a href="https://wa.me/966500745419?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D8%A8%D8%AD%D8%AC%D8%B2%20%D9%85%D9%88%D8%B9%D8%AF%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A3%D9%86%D9%88%D8%AB%D8%A9%20%D8%A7%D9%84%D8%B5%D8%A7%D9%81%D9%8A%D8%A9" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M.06 24l1.68-6.13A11.8 11.8 0 0 1 .16 11.9C.16 5.34 5.5 0 12.06 0a11.8 11.8 0 0 1 8.4 3.48 11.8 11.8 0 0 1 3.48 8.42c0 6.56-5.34 11.9-11.9 11.9a11.9 11.9 0 0 1-5.7-1.45L.06 24zM6.6 20.2c1.65.98 3.23 1.56 5.45 1.56 5.45 0 9.9-4.43 9.9-9.88 0-5.46-4.43-9.9-9.9-9.9-5.46 0-9.89 4.44-9.89 9.9 0 2.33.68 4.07 1.83 5.9l-.99 3.62 3.6-.95z"/></svg>احجزي موعدكِ الآن</a>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="sec contact" id="contact">
+  <div class="wrap">
+    <div class="cc-grid">
+      <div class="cc-tx">
+        <span class="eyebrow">Contact</span>
+        <h2>زورينا في <span class="en">القطيف</span></h2>
+        <p>يسعدنا استقبالكِ في مركز الأنوثة الصافية. احجزي موعدكِ مسبقًا عبر واتساب لتجربةٍ أكثر راحة وخصوصية.</p>
+        <div class="cc-info">
+          <a href="https://maps.google.com/?q=مركز الأنوثة الصافية النسائي القطيف" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 2a8 8 0 0 0-8 8c0 5.4 8 12 8 12s8-6.6 8-12a8 8 0 0 0-8-8zm0 11a3 3 0 1 1 0-6 3 3 0 0 1 0 6z"/></svg>شارع عبدالله بن الحارث، حي الشاطئ، القطيف</a>
+          <a href="tel:+966500745419"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.58.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1A17 17 0 0 1 3 4c0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.46.57 3.58.12.35.03.75-.24 1.02L6.6 10.8z"/></svg>050 074 5419</a>
+          <div><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm0 5v5l3 2"/></svg>يوميًا · من 2 ظهرًا حتى وقتٍ متأخر</div>
+        </div>
+      </div>
+      <div class="cc-act">
+        <a class="cbtn wa" href="https://wa.me/966500745419?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D8%A8%D8%AD%D8%AC%D8%B2%20%D9%85%D9%88%D8%B9%D8%AF%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A3%D9%86%D9%88%D8%AB%D8%A9%20%D8%A7%D9%84%D8%B5%D8%A7%D9%81%D9%8A%D8%A9" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M.06 24l1.68-6.13A11.8 11.8 0 0 1 .16 11.9C.16 5.34 5.5 0 12.06 0a11.8 11.8 0 0 1 8.4 3.48 11.8 11.8 0 0 1 3.48 8.42c0 6.56-5.34 11.9-11.9 11.9a11.9 11.9 0 0 1-5.7-1.45L.06 24zM6.6 20.2c1.65.98 3.23 1.56 5.45 1.56 5.45 0 9.9-4.43 9.9-9.88 0-5.46-4.43-9.9-9.9-9.9-5.46 0-9.89 4.44-9.89 9.9 0 2.33.68 4.07 1.83 5.9l-.99 3.62 3.6-.95z"/></svg>احجزي عبر واتساب</a>
+        <a class="cbtn tel" href="tel:+966500745419"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.58.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1A17 17 0 0 1 3 4c0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.46.57 3.58.12.35.03.75-.24 1.02L6.6 10.8z"/></svg>اتصال مباشر</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-top">
+      <a href="#top" class="brand"><img src="img/logo.jpg" alt="شعار الأنوثة الصافية"><span class="t"><span class="n">الأنوثة الصافية</span><span class="s">Embrace your pure essence</span></span></a>
+      <p>مركز الأنوثة الصافية النسائي · القطيف. عنايةٌ صافية تليق بكِ.</p>
+    </div>
+    <div class="foot-bot">
+      <small>© 2026 مركز الأنوثة الصافية · جميع الحقوق محفوظة</small>
+      <small class="en">Designed by Ali · wa.me/966505989304</small>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/966500745419?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7" target="_blank" rel="noopener" aria-label="واتساب">
+  <svg viewBox="0 0 24 24"><path d="M.06 24l1.68-6.13A11.8 11.8 0 0 1 .16 11.9C.16 5.34 5.5 0 12.06 0a11.8 11.8 0 0 1 8.4 3.48 11.8 11.8 0 0 1 3.48 8.42c0 6.56-5.34 11.9-11.9 11.9a11.9 11.9 0 0 1-5.7-1.45L.06 24zM6.6 20.2c1.65.98 3.23 1.56 5.45 1.56 5.45 0 9.9-4.43 9.9-9.88 0-5.46-4.43-9.9-9.9-9.9-5.46 0-9.89 4.44-9.89 9.9 0 2.33.68 4.07 1.83 5.9l-.99 3.62 3.6-.95zM17.9 14.6c-.07-.12-.27-.2-.57-.35-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.65.07-.3-.15-1.25-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.49 0 1.47 1.07 2.89 1.22 3.09.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.17-1.42z"/></svg>
+</a>
+
+<script>
+(function(){
+  var pre=document.getElementById('pre');
+  function hide(){ if(pre){pre.classList.add('done');} }
+  window.addEventListener('load',function(){setTimeout(hide,500);});
+  setTimeout(hide,2600);
+  var nav=document.getElementById('nav'), prog=document.querySelector('#prog i');
+  function onScroll(){
+    var y=window.scrollY||document.documentElement.scrollTop;
+    if(y>40)nav.classList.add('shrink');else nav.classList.remove('shrink');
+    var h=document.documentElement.scrollHeight-window.innerHeight;
+    if(prog)prog.style.width=(h>0?(y/h*100):0)+'%';
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+  var burger=document.getElementById('burger'), mob=document.getElementById('mob');
+  if(burger&&mob){
+    burger.addEventListener('click',function(){burger.classList.toggle('x');mob.classList.toggle('open');});
+    mob.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){burger.classList.remove('x');mob.classList.remove('open');});});
+  }
+  var rvs=[].slice.call(document.querySelectorAll('.rv'));
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.12,rootMargin:'0px 0px -8% 0px'});
+    rvs.forEach(function(el){io.observe(el);});
+    function safety(){var vh=window.innerHeight;rvs.forEach(function(el){if(el.classList.contains('in'))return;var r=el.getBoundingClientRect();if(r.top<vh*.96){el.classList.add('in');}});}
+    window.addEventListener('scroll',safety,{passive:true});setTimeout(safety,400);
+  } else { rvs.forEach(function(el){el.classList.add('in');}); }
+  setTimeout(function(){rvs.forEach(function(el){if(!el.classList.contains('in'))el.classList.add('in');});},2800);
+})();
+</script>
+</body>
+</html>
